@@ -1,0 +1,33 @@
+data:
+  type: ""
+  seed: 42
+  data_path: ""
+
+loader:
+  type: "reproducible"
+  batch_size: 16
+  num_workers: 8
+  pin_memory: True
+
+model:
+  type: ''
+
+
+trainer:
+  eval_metric_key: 'val_loss'
+  device: 'cuda:0'
+  type: ""
+  epochs: 200
+  lr: 1e-3
+  save_path: 'checkpoints/exp1'
+  seed: 42
+  scheduler:
+    warmup_epochs: 5
+    lr_min: 1e-5
+  optimizer:
+    type: 'adam'
+    weight_decay: 0.0
+  
+  
+remark: ""
+
